@@ -48,6 +48,14 @@ The project utilizes the insurance.csv dataset, which includes various features 
 - Region: Geographical region of the individual.
 - Expenses: Medical expenses incurred by the individual.
 
+  ## 🚀 Deployment
+
+To run the application locally:
+1. Clone the repository:
+   git clone https://github.com/pratham12354/insurance-premium-prediction-app.git
+   cd insurance-premium-prediction-app
+
+
 
 
 
