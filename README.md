@@ -1,15 +1,27 @@
 # 🧠 Insurance Premium Prediction App
 
-A simple ML web app to predict medical insurance premiums using user inputs: age, gender, BMI, children count, smoking status, and region.
+The Insurance Premium Prediction App is a machine learning-powered web application designed to estimate health insurance premiums based on individual attributes. By inputting personal details such as age, gender, BMI, smoking habits, number of children, and region, users can receive an estimated insurance premium. This tool aims to assist individuals in understanding potential insurance costs and help insurance providers in assessing risk profiles.
 
 ---
 
 ## 🚀 Features
 
-- REST API (FastAPI) for prediction  
-- Frontend interface (Streamlit / simple UI)  
-- Trained model loaded via pickle / joblib  
-- Docker support  
+- User-Friendly Interface: A clean and intuitive web interface built with Streamlit, allowing users to easily input their details and obtain premium estimates.
+
+- Machine Learning Model: Utilizes a trained machine learning model to predict insurance premiums based on user inputs.
+
+- Model Deployment: The application is deployed using FastAPI for the backend and Streamlit for the frontend, ensuring a seamless user experience. 
+
+---
+
+## ⚙️ Technologies Used
+
+- Backend: FastAPI
+- Frontend: Streamlit
+- Machine Learning: Python, scikit-learn
+- Model Serialization: Pickle
+- Containerization: Docker
+- Web Deployment: Heroku
 
 ---
 
@@ -23,6 +35,18 @@ A simple ML web app to predict medical insurance premiums using user inputs: age
 `├── requirements.txt        # Python dependencies`  
 `├── Dockerfile              # For Docker container`  
 `└── README.md               # Documentation`
+
+## 📊 Dataset
+
+The project utilizes the insurance.csv dataset, which includes various features such as:
+
+- Age: The age of the individual.
+- Sex: Gender of the individual.
+- BMI: Body Mass Index.
+- Children: Number of children/dependents covered by the insurance.
+- Smoker: Whether the individual smokes (binary: yes/no).
+- Region: Geographical region of the individual.
+- Expenses: Medical expenses incurred by the individual.
 
 
 
