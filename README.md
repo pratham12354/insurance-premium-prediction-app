@@ -51,8 +51,7 @@ The project utilizes the insurance.csv dataset, which includes various features 
   ## 🚀 Deployment
 
 To run the application locally:
-1. Clone the repository:
-   'git clone https://github.com/pratham12354/insurance-premium-prediction-app.git'
+1. Clone the repository:  git clone https://github.com/pratham12354/insurance-premium-prediction-app.git
 
 
 
