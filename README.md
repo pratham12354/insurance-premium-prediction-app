@@ -27,3 +27,18 @@ It uses the popular **Insurance dataset**, trains a regression model, and provid
 
 ## 📁 Project Structure
 
+# 🧠 Insurance Premium Prediction App
+
+## 🚀 Project Overview
+A machine learning web app that predicts insurance premium...
+
+## 🧰 Tech Stack
+- 🐍 **Python 3.8+**
+- ⚡ **FastAPI** – Backend
+- 🤖 **Scikit-Learn** – Model training
+- 📊 **Pandas & NumPy** – Data handling
+- 🐳 **Docker** – Containerization
+
+## ⚙️ Installation & Setup
+...
+
