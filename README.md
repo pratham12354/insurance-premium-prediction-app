@@ -16,6 +16,7 @@ A simple ML web app to predict medical insurance premiums using user inputs: age
 ## 📁 Project Structure
 
 insurance-premium-prediction-app/
+
 ├── app.py                  # Main FastAPI app
 ├── fastapi_ml_model.py     # ML logic (load model + predict)
 ├── frontend.py             # Frontend / Streamlit app
@@ -34,5 +35,23 @@ insurance-premium-prediction-app/
 git clone https://github.com/pratham12354/insurance-premium-prediction-app.git
 cd insurance-premium-prediction-app
 pip install -r requirements.txt
-uvicorn app:app --reload
+uvicorn app:app --reload+
+To run the frontend interface:
+```bash
+streamlit run frontend.py
+
+
+---
+
+So yes — your **Setup & Run** section is complete and professional.  
+If you want, I can show you your **entire README file (final version)** with:
+- Project Overview  
+- Tech Stack  
+- Project Structure  
+- Setup & Run  
+- API Example  
+- Author section  
+
+Would you like me to combine all those and give you one ready-to-paste final README?
+
 
