@@ -1,3 +1,4 @@
+
 # 🧠 Insurance Premium Prediction App
 
 The Insurance Premium Prediction App is a machine learning-powered web application designed to estimate health insurance premiums based on individual attributes. By inputting personal details such as age, gender, BMI, smoking habits, number of children, and region, users can receive an estimated insurance premium. This tool aims to assist individuals in understanding potential insurance costs and help insurance providers in assessing risk profiles.
@@ -52,6 +53,12 @@ The project utilizes the insurance.csv dataset, which includes various features 
 
 To run the application locally:
 1. Clone the repository:  git clone https://github.com/pratham12354/insurance-premium-prediction-app.git
+2. Install dependencies:  pip install -r requirements.txt
+3. Run the FastAPI app: uvicorn app:app --reload
+4. Run the Streamlit frontend:  streamlit run frontend.py
+5. run the application using Docker: docker build -t insurance-premium-prediction-app .
+docker run -p 8000:8000 insurance-premium-prediction-app
+
 
 
 
