@@ -13,7 +13,8 @@ A simple ML web app to predict medical insurance premiums using user inputs: age
 
 ---
 
-`insurance-premium-prediction-app/`  
+insurance-premium-prediction-app/
+
 `├── app.py                  # Main FastAPI app`  
 `├── fastapi_ml_model.py     # ML logic (load model + predict)`  
 `├── frontend.py             # Frontend / Streamlit app`  
