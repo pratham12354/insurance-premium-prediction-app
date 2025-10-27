@@ -1,7 +1,7 @@
 import streamlit as st
 import requests
 
-API_URL = "http://127.0.0.1:8000/predict"
+API_URL = "https://insurance-premium-prediction-app-alva.onrender.com/predict"
 
 st.title("Insurence Prmium Categorie Predict")
 st.markdown("Enter your detail below:")
