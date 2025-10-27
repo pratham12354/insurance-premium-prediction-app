@@ -77,7 +77,8 @@ pipeline.fit(X_train, y_train)
 
 # Predict and evaluate
 y_pred = pipeline.predict(X_test)
-accuracy_score(y_test, y_pred)
+
+print("Accuracy Score is:",accuracy_score(y_test, y_pred))
 X_test.sample(5)
 import pickle
 
